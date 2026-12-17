@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="160dp"
+    android:viewportWidth="320"
+    android:viewportHeight="160">
+    <!-- Rainy deep navy gradient -->
+    <path android:pathData="M0,18C0,8.06 8.06,0 18,0L302,0C311.94,0 320,8.06 320,18L320,142C320,151.94 311.94,160 302,160L18,160C8.06,160 0,151.94 0,142Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="160"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0C213D" />
+                <item android:offset="1.0" android:color="#1E416B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Rain cloud + streak shadows in background -->
+    <path
+        android:fillColor="#1CFFFFFF"
+        android:pathData="M214,82C199,82 187,70 187,56C187,43 197,32 209,30C215,15 229,6 246,6C267,6 284,22 286,43C299,45 309,56 309,69C309,83 298,94 284,94L214,94Z" />
+    <path
+        android:strokeColor="#2A90E0EF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M222,106L212,134M250,106L240,134M278,106L268,134" />
+</vector>

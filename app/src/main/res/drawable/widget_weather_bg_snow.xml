@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="160dp"
+    android:viewportWidth="320"
+    android:viewportHeight="160">
+    <!-- Cold / Snow ice-blue gradient -->
+    <path android:pathData="M0,18C0,8.06 8.06,0 18,0L302,0C311.94,0 320,8.06 320,18L320,142C320,151.94 311.94,160 302,160L18,160C8.06,160 0,151.94 0,142Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="160"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0A4768" />
+                <item android:offset="1.0" android:color="#278AB5" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Frost snowflake crystal shadow in background -->
+    <path
+        android:strokeColor="#22FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M262,24L262,116M216,70L308,70M229,37L295,103M295,37L229,103" />
+</vector>

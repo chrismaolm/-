@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="160dp"
+    android:viewportWidth="320"
+    android:viewportHeight="160">
+    <!-- Overcast/Cloudy slate grey gradient -->
+    <path android:pathData="M0,18C0,8.06 8.06,0 18,0L302,0C311.94,0 320,8.06 320,18L320,142C320,151.94 311.94,160 302,160L18,160C8.06,160 0,151.94 0,142Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="160"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#3F4A59" />
+                <item android:offset="1.0" android:color="#5F6D80" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft cloud silhouette shadow in background -->
+    <path
+        android:fillColor="#20FFFFFF"
+        android:pathData="M210,104C193,104 180,91 180,75C180,60 191,48 205,46C211,29 227,18 246,18C269,18 288,36 290,59C305,62 316,74 316,89C316,105 303,118 287,118L210,118Z" />
+</vector>
